@@ -40,3 +40,7 @@ git clone https://github.com/AyeshaAndleeb/smart-medical-report-analyzer.git
 cd smart-medical-report-analyzer
 
 ## Set up Python environment
+python -m venv venv
+source venv/bin/activate      # Linux / macOS
+venv\Scripts\activate         # Windows
+
