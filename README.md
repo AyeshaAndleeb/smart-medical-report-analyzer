@@ -32,20 +32,6 @@ Turn patient medical reports into actionable health insights using specialized A
 
 ---
 
-## 📁 Project Structure
-
-mediscan/
-│
-├── Utils/
-│ └── Agent.py # Core AI agent classes
-├── Main.py # Entry point to run the analysis
-├── Medical_Report.txt # Sample patient report
-├── README.md # Project documentation
-└── .gitignore # Ignored files (env, pycache, secrets)
-
-
----
-
 ## ⚡ Getting Started
 
 ### 1. Clone the repository
